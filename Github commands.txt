@@ -1,0 +1,365 @@
+# 1. Configure Git (One Time)
+
+
+git config --global user.name "Your Name"
+git config --global user.email "your@email.com"
+git config --global --list
+
+
+---
+
+# 2. Create and Initialize Repository
+
+
+mkdir myproject
+cd myproject
+
+git init
+
+
+Check repository status:
+
+
+git status
+
+
+---
+
+# 3. Add Files
+
+Create a file:
+
+
+touch file1.txt
+
+
+Add a single file:
+
+
+git add file1.txt
+
+
+Add all files:
+
+
+git add .
+
+
+---
+
+# 4. Commit Changes
+
+
+git commit -m "Initial commit"
+
+
+View commit history:
+
+
+git log
+
+
+Short version:
+
+
+git log --oneline
+
+
+---
+
+# 5. Check Differences
+
+See modified files:
+
+
+git status
+
+
+See exact changes:
+
+
+git diff
+
+
+---
+
+# 6. Connect to GitHub Repository
+
+
+git remote add origin <repository-url>
+
+
+Check remote:
+
+
+git remote -v
+
+
+---
+
+# 7. Push Code to GitHub
+
+First push:
+
+
+git branch -M main
+git push -u origin main
+
+
+Next pushes:
+
+
+git push
+
+
+---
+
+# 8. Clone Existing Repository
+
+bash
+git clone <repository-url>
+
+
+Example:
+
+
+git clone https://github.com/user/project.git
+
+
+---
+
+# 9. Pull Latest Changes
+
+
+git pull
+
+
+Fetch without merging:
+
+
+git fetch
+
+
+---
+
+# 10. Branch Management
+
+Create branch:
+
+
+git branch feature1
+
+
+List branches:
+
+
+git branch
+
+
+Switch branch:
+
+
+git checkout feature1
+
+
+Create and switch:
+
+
+git checkout -b feature1
+
+
+(Modern alternative)
+
+
+git switch feature1
+git switch -c feature1
+
+
+Delete branch:
+
+
+git branch -d feature1
+
+
+---
+
+# 11. Merge Branches
+
+Switch to main:
+
+
+git checkout main
+
+
+Merge:
+
+
+git merge feature1
+
+
+---
+
+# 12. Undo Changes
+
+Discard unstaged changes:
+
+
+git restore file1.txt
+
+
+Unstage a file:
+
+
+git restore --staged file1.txt
+
+
+Reset last commit (keep changes):
+
+
+git reset --soft HEAD~1
+
+
+Remove last commit completely:
+
+
+git reset --hard HEAD~1
+
+
+---
+
+# 13. Remove Files
+
+Delete from Git and local system:
+
+
+git rm file1.txt
+
+
+Rename file:
+
+
+git mv old.txt new.txt
+
+
+---
+
+# 14. Stash (Temporary Save)
+
+Save work:
+
+
+git stash
+
+
+List stashes:
+
+
+git stash list
+
+
+Apply stash:
+
+
+git stash apply
+
+
+Remove stash after applying:
+
+
+git stash pop
+
+
+---
+
+# 15. Tagging
+
+Create tag:
+
+
+git tag v1.0
+
+
+List tags:
+
+
+git tag
+
+
+Push tag:
+
+
+git push origin v1.0
+
+
+---
+
+# 16. View Commit Information
+
+Show commit details:
+
+
+git show
+
+
+Show specific commit:
+
+
+git show <commit-id>
+
+
+---
+
+17. Practice Workflow (Most Important)
+
+
+git init
+git status
+git add .
+git commit -m "First commit"
+git remote add origin <repo-url>
+git push -u origin main
+
+# Make changes
+
+git status
+git add .
+git commit -m "Updated project"
+git push
+
+
+---
+
+ 18. DevOps Interview Must-Know Commands
+
+`
+git init
+git clone
+git status
+git add .
+git commit -m
+git log --oneline
+git branch
+git checkout -b
+git switch
+git merge
+git pull
+git fetch
+git push
+git remote -v
+git stash
+git diff
+git reset
+git restore
+git tag
+git rm
+git mv
+
+
+Daily Git Flow
+
+
+git pull
+git status
+git add .
+git commit -m "Your message"
+git push

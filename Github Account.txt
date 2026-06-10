@@ -1,0 +1,10 @@
+Github Account
+
+Id: balanvar78
+email: balan.var78@gmail.com
+
+
+git config --global user.name “balanvar78” 
+ 
+git config --global user.email “balan.var78@gmail.com”
+ 
